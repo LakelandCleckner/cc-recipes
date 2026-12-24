@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="cc_recipes"
+version="1.0.2"
+displayName="CC Recipes"
+authors="LakelandCleckner"
+displayURL="https://github.com/LakelandCleckner/cc-recipes"
+description='''Adds a "recipes" API to ComputerCraft computers with the server's real crafting-table recipes (datapack and KubeJS changes included). Server side only; players don't need it.'''
+
+[[dependencies.cc_recipes]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.cc_recipes]]
+modId="computercraft"
+type="required"
+versionRange="[1.113,)"
+ordering="AFTER"
+side="BOTH"
